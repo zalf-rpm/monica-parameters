@@ -10,8 +10,9 @@ and `general/`, converted from `master` with
 
     monica-run --convert-parameters .
 
-The same paths as on `master`, strict JSON. Values are in MONICA's units
-(the unit tags of `master` are left out); keys MONICA doesn't read are kept
+The same paths as on `master`, strict JSON. Values keep their units
+(`[0.002, "d-1"]`, as documentation; MONICA checks and converts them),
+the descriptions (a third element) are left out; keys MONICA doesn't read are kept
 as `x-...`. The soil tables (`soil/`) and `projects/` are unchanged.
 
 For MONICA with format 2 (the Odin MONICA, which reads both names; its

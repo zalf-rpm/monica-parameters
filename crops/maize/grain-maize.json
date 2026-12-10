@@ -1,227 +1,41 @@
-{  
-  "AssimilatePartitioningCoeff":[  
-    [  
-      0.59999999999999998,
-      0.40000000000000002,
-      0,
-      0
-    ],
-    [  
-      0.55000000000000004,
-      0.25,
-      0.20000000000000001,
-      0
-    ],
-    [  
-      0.20000000000000001,
-      0.20000000000000001,
-      0.59999999999999998,
-      0
-    ],
-    [  
-      0.050000000000000003,
-      0.050000000000000003,
-      0.65000000000000002,
-      0.25
-    ],
-    [  
-      0,
-      0,
-      0,
-      1
-    ],
-    [  
-      0,
-      0,
-      0,
-      1
-    ],
-    [  
-      0,
-      0,
-      0,
-      1
-    ]
+{
+  "assimilate_partitioning_coeff": [
+    [0.6, 0.4, 0, 0], [0.55, 0.25, 0.2, 0], [0.2, 0.2, 0.6, 0], [0.05, 0.05, 0.65, 0.25], [0, 0, 0, 1], [0, 0, 0, 1],
+    [0, 0, 0, 1]
   ],
-  "BaseDaylength":[  
-    [  
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "h"
+  "base_daylength": [0, 0, 0, 0, 0, 0, 0],
+  "begin_sensitive_phase_heat_stress": 0,
+  "critical_temperature_heat_stress": 31,
+  "crop_height_p1": 9,
+  "crop_height_p2": 0.3499999940395355,
+  "crop_specific_max_rooting_depth": 1.399999976158142,
+  "name": "grain maize",
+  "daylength_requirement": [0, 0, 0, 0, 0, 0, 0],
+  "description": "",
+  "drought_stress_threshold": [0.5, 0.5, 0.5, 0.5, 0.6, 0.6, 0.2],
+  "end_sensitive_phase_heat_stress": 0,
+  "frost_dehardening": 0,
+  "frost_hardening": 0,
+  "heat_sum_irrigation_end": 993,
+  "heat_sum_irrigation_start": 113,
+  "lt50": 0,
+  "latest_harvest_doy": -1,
+  "low_temperature_exposure": 0,
+  "max_assimilation_rate": 96,
+  "max_crop_height": 2,
+  "optimum_temperature": [30, 30, 30, 30, 30, 30, 30],
+  "cutting_components": [],
+  "primary_yield_components": [{"organ_id": 4, "dry_matter_content": 0.86, "share": 0.78}],
+  "secondary_yield_components": [],
+  "organ_senescence_rate": [
+    [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0.005, 0.001, 0, 0], [0.1, 0.003, 0, 0], [0.1, 0.005, 0.013, 0],
+    [0, 0.02, 0.02, 0]
   ],
-  "BeginSensitivePhaseHeatStress":[  
-    0,
-    "°C d"
-  ],
-  "CriticalTemperatureHeatStress":[  
-    31,
-    "°C"
-  ],
-  "CropHeightP1":9,
-  "CropHeightP2":0.34999999403953552,
-  "CropSpecificMaxRootingDepth":1.3999999761581421,
-  "CultivarName":"grain maize",
-  "DaylengthRequirement":[  
-    [  
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "h"
-  ],
-  "Description":"",
-  "DroughtStressThreshold":[  
-    0.5,
-    0.5,
-    0.5,
-    0.5,
-    0.59999999999999998,
-    0.59999999999999998,
-    0.20000000000000001
-  ],
-  "EndSensitivePhaseHeatStress":[  
-    0,
-    "°C d"
-  ],
-  "FrostDehardening":0,
-  "FrostHardening":0,
-  "HeatSumIrrigationEnd":993,
-  "HeatSumIrrigationStart":113,
-  "LT50cultivar":0,
-  "LatestHarvestDoy":-1,
-  "LowTemperatureExposure":0,
-  "MaxAssimilationRate":96,
-  "MaxCropHeight":[  
-    2,
-    "m"
-  ],
-  "OptimumTemperature":[  
-    [  
-      30,
-      30,
-      30,
-      30,
-      30,
-      30,
-      30
-    ],
-    "°C"
-  ],
-  "OrganIdsForCutting":[  
-
-  ],
-  "OrganIdsForPrimaryYield":[  
-    {  
-      "organId":4,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.85999999999999999,
-      "yieldPercentage":0.78000000000000003
-    }
-  ],
-  "OrganIdsForSecondaryYield":[  
-
-  ],
-  "OrganSenescenceRate":[  
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0.0050000000000000001,
-      0.001,
-      0,
-      0
-    ],
-    [  
-      0.10000000000000001,
-      0.0030000000000000001,
-      0,
-      0
-    ],
-    [  
-      0.10000000000000001,
-      0.0050000000000000001,
-      0.012999999999999999,
-      0
-    ],
-    [  
-      0,
-      0.02,
-      0.02,
-      0
-    ]
-  ],
-  "Perennial":false,
-  "ResidueNRatio":0.5,
-  "RespiratoryStress":0,
-  "SpecificLeafArea":[  
-    [  
-      0.0028,
-      0.002,
-      0.002,
-      0.0019,
-      0.0018,
-      0.0018,
-      0.0018
-    ],
-    "ha kg-1"
-  ],
-  "StageKcFactor":[  
-    [  
-      0.40000000000000002,
-      1,
-      1,
-      1.2,
-      1.25,
-      1.25,
-      1
-    ],
-    "1;0"
-  ],
-  "StageTemperatureSum":[  
-    [  
-      68,
-      284,
-      190,
-      250,
-      200,
-      400,
-      25
-    ],
-    "°C d"
-  ],
-  "VernalisationRequirement":[  
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-  ],
-  "type":"CultivarParameters"
+  "is_perennial_crop": false,
+  "residue_n_ratio": 0.5,
+  "respiratory_stress": 0,
+  "specific_leaf_area": [0.0028, 0.002, 0.002, 0.0019, 0.0018, 0.0018, 0.0018],
+  "stage_kc_factor": [0.4, 1, 1, 1.2, 1.25, 1.25, 1],
+  "stage_temperature_sum": [68, 284, 190, 250, 200, 400, 25],
+  "vernalization_requirement": [0, 0, 0, 0, 0, 0, 0]
 }

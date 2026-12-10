@@ -1,284 +1,47 @@
-{  
-  "AssimilatePartitioningCoeff":[  
-    [  
-      0,
-      0.40000000000000002,
-      0.59999999999999998,
-      0,
-      0,
-      0
-    ],
-    [  
-      0.02,
-      0.40000000000000002,
-      0.54000000000000004,
-      0.01,
-      0.029999999999999999,
-      0
-    ],
-    [  
-      0.029999999999999999,
-      0.29999999999999999,
-      0.40000000000000002,
-      0.22,
-      0.050000000000000003,
-      0
-    ],
-    [  
-      0.059999999999999998,
-      0.14999999999999999,
-      0.22,
-      0.5,
-      0.070000000000000007,
-      0
-    ],
-    [  
-      0.01,
-      0.059999999999999998,
-      0.080000000000000002,
-      0,
-      0.050000000000000003,
-      0.80000000000000004
-    ],
-    [  
-      0.45000000000000001,
-      0.050000000000000003,
-      0.050000000000000003,
-      0,
-      0.45000000000000001,
-      0.45000000000000001
-    ],
-    [  
-      0,
-      0.20000000000000001,
-      0,
-      0,
-      0,
-      0
-    ]
+{
+  "assimilate_partitioning_coeff": [
+    [0, 0.4, 0.6, 0, 0, 0], [0.02, 0.4, 0.54, 0.01, 0.03, 0], [0.03, 0.3, 0.4, 0.22, 0.05, 0],
+    [0.06, 0.15, 0.22, 0.5, 0.07, 0], [0.01, 0.06, 0.08, 0, 0.05, 0.8], [0.45, 0.05, 0.05, 0, 0.45, 0.45],
+    [0, 0.2, 0, 0, 0, 0]
   ],
-  "BaseDaylength":[  
-    [  
-      14,
-      14,
-      14,
-      12,
-      12,
-      10,
-      10
-    ],
-    "h"
+  "base_daylength": [14, 14, 14, 12, 12, 10, 10],
+  "begin_sensitive_phase_heat_stress": 620,
+  "critical_temperature_heat_stress": 31,
+  "crop_height_p1": 9,
+  "crop_height_p2": 0.3499999940395355,
+  "crop_specific_max_rooting_depth": 1.600000023841858,
+  "name": "transplant",
+  "daylength_requirement": [0, 0, 0, 0, 0, 0, 0],
+  "description": "",
+  "drought_stress_threshold": [0.8, 0.8, 0.65, 0.65, 0.65, 0.65, 0.65],
+  "end_sensitive_phase_heat_stress": 720,
+  "frost_dehardening": 0,
+  "frost_hardening": 0,
+  "heat_sum_irrigation_end": 1400,
+  "heat_sum_irrigation_start": 100,
+  "lt50": 0,
+  "latest_harvest_doy": -1,
+  "low_temperature_exposure": 0,
+  "max_assimilation_rate": 45,
+  "max_crop_height": 1,
+  "optimum_temperature": [26, 30, 30, 26, 25, 25, 25],
+  "cutting_components": [
+    {"organ_id": 2, "dry_matter_content": 0.30000001192092896, "share": 0.85},
+    {"organ_id": 3, "dry_matter_content": 0.30000001192092896, "share": 0.85},
+    {"organ_id": 4, "dry_matter_content": 0.30000001192092896, "share": 0.85},
+    {"organ_id": 6, "dry_matter_content": 0.30000001192092896, "share": 0.85}
   ],
-  "BeginSensitivePhaseHeatStress":[  
-    620,
-    "°C d"
+  "primary_yield_components": [{"organ_id": 3, "dry_matter_content": 0.3, "share": 0.85}, {"organ_id": 6, "dry_matter_content": 0.3, "share": 0.85}],
+  "secondary_yield_components": [],
+  "organ_senescence_rate": [
+    [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0.005, 0, 0, 0, 0],
+    [0, 0.2, 0, 0, 0, 0], [0, 0.2, 0, 0, 0, 0]
   ],
-  "CriticalTemperatureHeatStress":[  
-    31,
-    "°C"
-  ],
-  "CropHeightP1":9,
-  "CropHeightP2":0.34999999403953552,
-  "CropSpecificMaxRootingDepth":1.6000000238418579,
-  "CultivarName":"transplant",
-  "DaylengthRequirement":[  
-    [  
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "h"
-  ],
-  "Description":"",
-  "DroughtStressThreshold":[  
-    0.80000000000000004,
-    0.80000000000000004,
-    0.65000000000000002,
-    0.65000000000000002,
-    0.65000000000000002,
-    0.65000000000000002,
-    0.65000000000000002
-  ],
-  "EndSensitivePhaseHeatStress":[  
-    720,
-    "°C d"
-  ],
-  "FrostDehardening":0,
-  "FrostHardening":0,
-  "HeatSumIrrigationEnd":1400,
-  "HeatSumIrrigationStart":100,
-  "LT50cultivar":0,
-  "LatestHarvestDoy":-1,
-  "LowTemperatureExposure":0,
-  "MaxAssimilationRate":45,
-  "MaxCropHeight":[  
-    1,
-    "m"
-  ],
-  "OptimumTemperature":[  
-    [  
-      26,
-      30,
-      30,
-      26,
-      25,
-      25,
-      25
-    ],
-    "°C"
-  ],
-  "OrganIdsForCutting":[  
-    {  
-      "organId":2,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.30000001192092896,
-      "yieldPercentage":0.84999999999999998
-    },
-    {  
-      "organId":3,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.30000001192092896,
-      "yieldPercentage":0.84999999999999998
-    },
-    {  
-      "organId":4,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.30000001192092896,
-      "yieldPercentage":0.84999999999999998
-    },
-    {  
-      "organId":6,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.30000001192092896,
-      "yieldPercentage":0.84999999999999998
-    }
-  ],
-  "OrganIdsForPrimaryYield":[  
-    {  
-      "organId":3,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.29999999999999999,
-      "yieldPercentage":0.84999999999999998
-    },
-    {  
-      "organId":6,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.29999999999999999,
-      "yieldPercentage":0.84999999999999998
-    }
-  ],
-  "OrganIdsForSecondaryYield":[  
-
-  ],
-  "OrganSenescenceRate":[  
-    [  
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0.0050000000000000001,
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0.20000000000000001,
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0.20000000000000001,
-      0,
-      0,
-      0,
-      0
-    ]
-  ],
-  "Perennial":true,
-  "ResidueNRatio":0.80000001192092896,
-  "RespiratoryStress":0,
-  "SpecificLeafArea":[  
-    [  
-      0.00164,
-      0.0018,
-      0.0015,
-      0.001,
-      0.001,
-      0.0013600000000000001,
-      0.0013600000000000001
-    ],
-    "ha kg-1"
-  ],
-  "StageKcFactor":[  
-    [  
-      0.34999999999999998,
-      0.55000000000000004,
-      0.55000000000000004,
-      1.1000000000000001,
-      1.1000000000000001,
-      0.55000000000000004,
-      0.55000000000000004
-    ],
-    "1;0"
-  ],
-  "StageTemperatureSum":[  
-    [  
-      120,
-      540,
-      360,
-      760,
-      700,
-      800,
-      50
-    ],
-    "°C d"
-  ],
-  "VernalisationRequirement":[  
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-  ],
-  "type":"CultivarParameters"
+  "is_perennial_crop": true,
+  "residue_n_ratio": 0.800000011920929,
+  "respiratory_stress": 0,
+  "specific_leaf_area": [0.00164, 0.0018, 0.0015, 0.001, 0.001, 0.00136, 0.00136],
+  "stage_kc_factor": [0.35, 0.55, 0.55, 1.1, 1.1, 0.55, 0.55],
+  "stage_temperature_sum": [120, 540, 360, 760, 700, 800, 50],
+  "vernalization_requirement": [0, 0, 0, 0, 0, 0, 0]
 }

@@ -1,22 +1,15 @@
 {
-    "BaseTemperature": 9.5,
-    "InitialSurfaceTemperature": 10,
-    
-    "DensityAir": [1.25, "kg/m3"],
-    "SpecificHeatCapacityAir": [1005, "J/(kg*K)", "at 300 K"],
-    
-    "DensityHumus": [1300, "kg/m3"],
-    "SpecificHeatCapacityHumus": [1920, "J/(kg*K)"],
-    
-    "DensityWater": [1000, "kg/m3"],
-    "SpecificHeatCapacityWater": [4192, "J/(kg*K)"],
-    
-    "QuartzRawDensity": [2650, "kg/m3"],
-    "SpecificHeatCapacityQuartz": [750, "J/(kg*K)"],
-    
-    "NTau": 0.65,
-    "SoilAlbedo": 0.7,
-    "SoilMoisture": 0.25,
-    
-    "type": "SoilTemperatureModuleParameters"
+  "base_temperature": 9.5,
+  "initial_surface_temperature": 10,
+  "air_density": 1.25,
+  "specific_heat_capacity_air": 1005,
+  "humus_density": 1300,
+  "specific_heat_capacity_humus": 1920,
+  "water_density": 1000,
+  "specific_heat_capacity_water": 4192,
+  "quartz_density": 2650,
+  "specific_heat_capacity_quartz": 750,
+  "n_tau": 0.65,
+  "soil_albedo": 0.7,
+  "soil_moisture": 0.25
 }

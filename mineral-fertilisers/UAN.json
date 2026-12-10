@@ -1,8 +1,1 @@
-{  
-  "Carbamid":0.5,
-  "NH4":0.25,
-  "NO3":0.25,
-  "id":"UAN",
-  "name":"Urea Ammonium Nitrate",
-  "type":"MineralFertiliserParameters"
-}
+{"urea": 0.5, "nh4": 0.25, "no3": 0.25, "id": "UAN", "name": "Urea Ammonium Nitrate"}

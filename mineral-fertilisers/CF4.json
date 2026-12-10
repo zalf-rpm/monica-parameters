@@ -1,8 +1,7 @@
-{  
-  "Carbamid":0,
-  "NH4":0.56499999761581421,
-  "NO3":0.43500000238418579,
-  "id":"CF4",
-  "name":"Compound fertiliser (43% NO3, 57% NH4)",
-  "type":"MineralFertiliserParameters"
+{
+  "urea": 0,
+  "nh4": 0.5649999976158142,
+  "no3": 0.4350000023841858,
+  "id": "CF4",
+  "name": "Compound fertiliser (43% NO3, 57% NH4)"
 }

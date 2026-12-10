@@ -1,217 +1,36 @@
 {
-  "CultivarName":"winter wheat",  
-  "WinterCrop": true,
-  "AssimilatePartitioningCoeff":[  
-    [  
-      0.5,
-      0.5,
-      0,
-      0
-    ],
-    [  
-      0.2,
-      0.2,
-      0.6,
-      0
-    ],
-    [  
-      0.1,
-      0.25,
-      0.6,
-      0.05
-    ],
-    [  
-      0,
-      0,
-      0,
-      1
-    ],
-    [  
-      0,
-      0,
-      0,
-      1
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ]
-  ],
-  "BaseDaylength":[  
-    [  
-      0,
-      1.33,
-      1.33,
-      1.33,
-      0,
-      0
-    ],
-    "h"
-  ],
-  "BeginSensitivePhaseHeatStress":[  
-    1100,
-    "°C d"
-  ],
-  "CriticalTemperatureHeatStress":[  
-    31,
-    "°C"
-  ],
-  "CropHeightP1":6,
-  "CropHeightP2":0.5,
-  "CropSpecificMaxRootingDepth":1.3,
-  "DaylengthRequirement":[  
-    [  
-      0,
-      11.5,
-      16.67,
-      16.67,
-      0,
-      0
-    ],
-    "h"
-  ],
-  "Description":"",
-  "DroughtStressThreshold":[  
-    1,
-    0.9,
-    1,
-    1,
-    0.9,
-    0.5
-  ],
-  "EndSensitivePhaseHeatStress":[  
-    1220,
-    "°C d"
-  ],
-  "FrostDehardening":5.05,
-  "FrostHardening":0.014,
-  "HeatSumIrrigationEnd":1676,
-  "HeatSumIrrigationStart":0,
-  "LT50cultivar":-24,
-  "LatestHarvestDoy":-1,
-  "LowTemperatureExposure":0.654,
-  "MaxAssimilationRate":30,
-  "MaxCropHeight":[  
-    0.83,
-    "m"
-  ],
-  "OptimumTemperature":[  
-    [  
-      30,
-      30,
-      30,
-      30,
-      30,
-      30
-    ],
-    "°C"
-  ],
-  "OrganIdsForCutting":[],
-  "OrganIdsForPrimaryYield":[  
-    {  
-      "organId":4,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.86,
-      "yieldPercentage":0.85
-    }
-  ],
-  "OrganIdsForSecondaryYield":[  
-    {  
-      "organId":2,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.86,
-      "yieldPercentage":0.85
-    },
-    {  
-      "organId":3,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.86,
-      "yieldPercentage":0.9
-    }
-  ],
-  "OrganSenescenceRate":[  
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0.15,
-      0.06,
-      0.06,
-      0
-    ],
-    [  
-      0.15,
-      0.06,
-      0.06,
-      0
-    ]
-  ],
-  "Perennial":false,
-  "ResidueNRatio":0.5,
-  "RespiratoryStress":0.54,
-  "SpecificLeafArea":[  
-    [  
-      0.0023,
-      0.0021,
-      0.0020,
-      0.0019,
-      0.0018,
-      0.0018
-    ],
-    "ha kg-1"
-  ],
-  "StageKcFactor":[  
-    [  
-      0.6,
-      0.8,
-      1.0,
-      1.0,
-      0.7,
-      0.25
-    ],
-    "1;0"
-  ],
-  "StageTemperatureSum":[  
-    [  
-      130,
-      284,
-      445,
-      100,
-      255,
-      25
-    ],
-    "°C d"
-  ],
-  "VernalisationRequirement":[  
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-  ],
-  "type":"CultivarParameters"
+  "name": "winter wheat",
+  "is_winter_crop": true,
+  "assimilate_partitioning_coeff": [[0.5, 0.5, 0, 0], [0.2, 0.2, 0.6, 0], [0.1, 0.25, 0.6, 0.05], [0, 0, 0, 1], [0, 0, 0, 1], [0, 0, 0, 0]],
+  "base_daylength": [0, 1.33, 1.33, 1.33, 0, 0],
+  "begin_sensitive_phase_heat_stress": 1100,
+  "critical_temperature_heat_stress": 31,
+  "crop_height_p1": 6,
+  "crop_height_p2": 0.5,
+  "crop_specific_max_rooting_depth": 1.3,
+  "daylength_requirement": [0, 11.5, 16.67, 16.67, 0, 0],
+  "description": "",
+  "drought_stress_threshold": [1, 0.9, 1, 1, 0.9, 0.5],
+  "end_sensitive_phase_heat_stress": 1220,
+  "frost_dehardening": 5.05,
+  "frost_hardening": 0.014,
+  "heat_sum_irrigation_end": 1676,
+  "heat_sum_irrigation_start": 0,
+  "lt50": -24,
+  "latest_harvest_doy": -1,
+  "low_temperature_exposure": 0.654,
+  "max_assimilation_rate": 30,
+  "max_crop_height": 0.83,
+  "optimum_temperature": [30, 30, 30, 30, 30, 30],
+  "cutting_components": [],
+  "primary_yield_components": [{"organ_id": 4, "dry_matter_content": 0.86, "share": 0.85}],
+  "secondary_yield_components": [{"organ_id": 2, "dry_matter_content": 0.86, "share": 0.85}, {"organ_id": 3, "dry_matter_content": 0.86, "share": 0.9}],
+  "organ_senescence_rate": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0.15, 0.06, 0.06, 0], [0.15, 0.06, 0.06, 0]],
+  "is_perennial_crop": false,
+  "residue_n_ratio": 0.5,
+  "respiratory_stress": 0.54,
+  "specific_leaf_area": [0.0023, 0.0021, 0.002, 0.0019, 0.0018, 0.0018],
+  "stage_kc_factor": [0.6, 0.8, 1.0, 1.0, 0.7, 0.25],
+  "stage_temperature_sum": [130, 284, 445, 100, 255, 25],
+  "vernalization_requirement": [0, 1, 0, 0, 0, 0]
 }

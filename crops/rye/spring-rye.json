@@ -1,218 +1,35 @@
-{  
-  "AssimilatePartitioningCoeff":[  
-    [  
-      0.53000000000000003,
-      0.46999999999999997,
-      0,
-      0
-    ],
-    [  
-      0.20000000000000001,
-      0.59999999999999998,
-      0.20000000000000001,
-      0
-    ],
-    [  
-      0.13,
-      0.37,
-      0.5,
-      0
-    ],
-    [  
-      0,
-      0,
-      0.25,
-      0.75
-    ],
-    [  
-      0,
-      0,
-      0,
-      1
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ]
-  ],
-  "BaseDaylength":[  
-    [  
-      0,
-      0,
-      7,
-      7,
-      0,
-      0
-    ],
-    "h"
-  ],
-  "BeginSensitivePhaseHeatStress":[  
-    420,
-    "°C d"
-  ],
-  "CriticalTemperatureHeatStress":[  
-    31,
-    "°C"
-  ],
-  "CropHeightP1":12,
-  "CropHeightP2":0.55000001192092896,
-  "CropSpecificMaxRootingDepth":1.3999999761581421,
-  "CultivarName":"spring rye",
-  "DaylengthRequirement":[  
-    [  
-      0,
-      20,
-      20,
-      20,
-      0,
-      0
-    ],
-    "h"
-  ],
-  "Description":"",
-  "DroughtStressThreshold":[  
-    1,
-    0.29999999999999999,
-    0.29999999999999999,
-    0.29999999999999999,
-    0.29999999999999999,
-    0.29999999999999999
-  ],
-  "EndSensitivePhaseHeatStress":[  
-    540,
-    "°C d"
-  ],
-  "FrostDehardening":0,
-  "FrostHardening":0,
-  "HeatSumIrrigationEnd":934,
-  "HeatSumIrrigationStart":406,
-  "LT50cultivar":0,
-  "LatestHarvestDoy":-1,
-  "LowTemperatureExposure":0,
-  "MaxAssimilationRate":38,
-  "MaxCropHeight":[  
-    1.2999999523162842,
-    "m"
-  ],
-  "OptimumTemperature":[  
-    [  
-      30,
-      30,
-      30,
-      30,
-      30,
-      30
-    ],
-    "°C"
-  ],
-  "OrganIdsForCutting":[  
-
-  ],
-  "OrganIdsForPrimaryYield":[  
-    {  
-      "organId":4,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.85999999999999999,
-      "yieldPercentage":0.94999999999999996
-    }
-  ],
-  "OrganIdsForSecondaryYield":[  
-    {  
-      "organId":2,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.85999999999999999,
-      "yieldPercentage":0.84999999999999998
-    },
-    {  
-      "organId":3,
-      "type":"YieldComponent",
-      "yieldDryMatter":0.85999999999999999,
-      "yieldPercentage":0.90000000000000002
-    }
-  ],
-  "OrganSenescenceRate":[  
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0,
-      0,
-      0
-    ],
-    [  
-      0,
-      0.029999999999999999,
-      0,
-      0
-    ],
-    [  
-      0,
-      0.029999999999999999,
-      0,
-      0
-    ]
-  ],
-  "Perennial":false,
-  "ResidueNRatio":0.30000001192092896,
-  "RespiratoryStress":0,
-  "SpecificLeafArea":[  
-    [  
-      0.002,
-      0.002,
-      0.002,
-      0.002,
-      0.002,
-      0.002
-    ],
-    "ha kg-1"
-  ],
-  "StageKcFactor":[  
-    [  
-      0.40000000000000002,
-      0.69999999999999996,
-      1.1000000000000001,
-      1.1000000000000001,
-      0.80000000000000004,
-      0.25
-    ],
-    "1;0"
-  ],
-  "StageTemperatureSum":[  
-    [  
-      148,
-      284,
-      200,
-      400,
-      350,
-      25
-    ],
-    "°C d"
-  ],
-  "VernalisationRequirement":[  
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-  ],
-  "type":"CultivarParameters"
+{
+  "assimilate_partitioning_coeff": [[0.53, 0.47, 0, 0], [0.2, 0.6, 0.2, 0], [0.13, 0.37, 0.5, 0], [0, 0, 0.25, 0.75], [0, 0, 0, 1], [0, 0, 0, 0]],
+  "base_daylength": [0, 0, 7, 7, 0, 0],
+  "begin_sensitive_phase_heat_stress": 420,
+  "critical_temperature_heat_stress": 31,
+  "crop_height_p1": 12,
+  "crop_height_p2": 0.550000011920929,
+  "crop_specific_max_rooting_depth": 1.399999976158142,
+  "name": "spring rye",
+  "daylength_requirement": [0, 20, 20, 20, 0, 0],
+  "description": "",
+  "drought_stress_threshold": [1, 0.3, 0.3, 0.3, 0.3, 0.3],
+  "end_sensitive_phase_heat_stress": 540,
+  "frost_dehardening": 0,
+  "frost_hardening": 0,
+  "heat_sum_irrigation_end": 934,
+  "heat_sum_irrigation_start": 406,
+  "lt50": 0,
+  "latest_harvest_doy": -1,
+  "low_temperature_exposure": 0,
+  "max_assimilation_rate": 38,
+  "max_crop_height": 1.2999999523162842,
+  "optimum_temperature": [30, 30, 30, 30, 30, 30],
+  "cutting_components": [],
+  "primary_yield_components": [{"organ_id": 4, "dry_matter_content": 0.86, "share": 0.95}],
+  "secondary_yield_components": [{"organ_id": 2, "dry_matter_content": 0.86, "share": 0.85}, {"organ_id": 3, "dry_matter_content": 0.86, "share": 0.9}],
+  "organ_senescence_rate": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0.03, 0, 0], [0, 0.03, 0, 0]],
+  "is_perennial_crop": false,
+  "residue_n_ratio": 0.30000001192092896,
+  "respiratory_stress": 0,
+  "specific_leaf_area": [0.002, 0.002, 0.002, 0.002, 0.002, 0.002],
+  "stage_kc_factor": [0.4, 0.7, 1.1, 1.1, 0.8, 0.25],
+  "stage_temperature_sum": [148, 284, 200, 400, 350, 25],
+  "vernalization_requirement": [0, 0, 0, 0, 0, 0]
 }

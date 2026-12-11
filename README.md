@@ -13,7 +13,10 @@ and `general/`, converted from `master` with
 The same paths as on `master`, strict JSON. Values keep their units
 (`[0.002, "d-1"]`, as documentation; MONICA checks and converts them),
 the descriptions (a third element) are left out; keys MONICA doesn't read are kept
-as `x-...`. The soil tables (`soil/`) and `projects/` are unchanged.
+as `x-...`. An old value that `master` keeps as a comment in the unit's
+place (`"CN_Ratio_AOM_Fast": [0, "80", ...]`, commit 185f5ac) is kept as
+`x-<name>_before` (`"x-cn_ratio_aom_fast_before": 80`). The soil tables
+(`soil/`) and `projects/` are unchanged.
 
 For MONICA with format 2 (the Odin MONICA, which reads both names; its
 release packages contain this branch). The C++ MONICA reads only the old

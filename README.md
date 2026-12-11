@@ -5,12 +5,15 @@ parameters for the monica model
 
 The parameter sets in MONICA's format 2 names (snake_case, e.g.
 `begin_sensitive_phase_heat_stress` for `BeginSensitivePhaseHeatStress`):
-`crops/`, `crop-residues/`, `mineral-fertilisers/`, `organic-fertilisers/`
+`crops/`, `crop-residues/`, `mineral-fertilizers/`, `organic-fertilizers/`
 and `general/`, converted from `master` with
 
     monica-run --convert-parameters .
 
-The same paths as on `master`, strict JSON. Values keep their units
+The same paths as on `master`, strict JSON, except that the fertilizer
+directories are spelled with z (`master`: `mineral-fertilisers/`,
+`organic-fertilisers/`; MONICA 4 finds a file under either name, with a
+warning for the old one). Values keep their units
 (`[0.002, "d-1"]`, as documentation; MONICA checks and converts them),
 the descriptions (a third element) are left out; keys MONICA doesn't read are kept
 as `x-...`. An old value that `master` keeps as a comment in the unit's
